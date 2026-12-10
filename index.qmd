@@ -87,11 +87,11 @@ In contemporary society, a reciprocal relationship exists between education and 
 
 必要な資料はCanvas LMS上にアップロードします。テキストはとくに指示しません。
 
-## 学生が準備すべき機器等/ Equipment, etc., that Students Should Prepare
+## 学生が準備すべき機器等
 
 授業内でコメントを提出するために、スマートフォン、PC、タブレットなどCanvas LMSにアクセスできる何かしらの通信機器を準備してください。
 
-## その他/ Others
+## その他
 
 - 授業は、講義形式での実施を中心とし、授業内でコメントを書く時間を設けます。
 

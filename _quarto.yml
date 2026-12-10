@@ -35,10 +35,10 @@ book:
     
     # 15分から20分程度で、スライドの転記は完了
     
-    - 1_test.qmd
-    - intro.qmd
-    - summary.qmd
-    - references.qmd
+    # - 1_test.qmd
+    # - intro.qmd
+    # - summary.qmd
+    # - references.qmd
 
 bibliography: references.bib
 
