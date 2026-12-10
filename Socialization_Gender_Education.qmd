@@ -212,7 +212,7 @@ title: "社会化（2）：教育とジェンダー"
 
 まずは、都道府県別にみた四年制大学進学率と、そこにみられる男女差の現状を確認しよう。
 
-![図1：都道府県別にみた（四年制）大学進学率](fig/genGap_zuhyo00-10.gif)
+![図1：都道府県別にみた（四年制）大学進学率](fig/genGap_zuhyo00-10.png)
 
 （出所：男女共同参画局（2025）、https://www.gender.go.jp/about_danjo/whitepaper/r07/zentai/html/zuhyo/zuhyo00-10.html）
 
@@ -235,7 +235,7 @@ title: "社会化（2）：教育とジェンダー"
 
 重要な点として、日本でみられるような進学における男性の優位性は、先進国の中では珍しいものとなっているということである。
 
-![高等教育在学率の国際比較](fig/genGap_tertiary_zuhyo01-05-03.gif)
+![高等教育在学率の国際比較](fig/genGap_tertiary_zuhyo01-05-03.png)
 
 （出所：男女共同参画局（2025）、https://www.gender.go.jp/about_danjo/whitepaper/h29/zentai/html/zuhyo/zuhyo01-05-03.html）
 

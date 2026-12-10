@@ -1,9 +1,5 @@
 ---
 title: "第1回 イントロダクション: 教育社会学"
-format:
-  html:
-    embed-resources: true
-    self-contained-math: true
 ---
 
 

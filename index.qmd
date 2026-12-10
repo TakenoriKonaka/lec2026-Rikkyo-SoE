@@ -1,5 +1,4 @@
 ---
-format: html
 engine: knitr
 ---
 
@@ -106,7 +105,9 @@ In contemporary society, a reciprocal relationship exists between education and 
 
 #### [★酒井朗・中村高康・多賀太編、『よくわかる教育社会学』、ミネルヴァ書房、2012](https://www.minervashobo.co.jp/book/b99532.html)
 
+::: {.content-visible when-format="html"}
 ![](https://www.minervashobo.co.jp//images/book/99532.gif)
+:::
 
 - やや古くなっている内容もあるが、見開きで1つのトピックの説明があるため参照しやすい
 
@@ -114,7 +115,9 @@ In contemporary society, a reciprocal relationship exists between education and 
 
 #### [★中村高康・松岡亮二編、2021、現場で使える教育社会学、ミネルヴァ書房](https://www.minervashobo.co.jp/book/b589599.html)
 
+::: {.content-visible when-format="html"}
 ![](https://www.minervashobo.co.jp//images/book/589599.jpg)
+:::
 
 - 主に教職の授業を想定した教科書となっているが、教育や学校における問題点を解消できるか、という観点を持ちたい人には有益
 
@@ -144,7 +147,9 @@ In contemporary society, a reciprocal relationship exists between education and 
 
 #### [松岡亮二編著、『教育論の新常識：格差・学力・政策・未来』、中央公論新社、2021（9784121507402）](https://www.chuko.co.jp/laclef/2021/09/150740.html)
 
+::: {.content-visible when-format="html"}
 ![](https://www.chuko.co.jp/book/150740.jpg)
+:::
 
 - 「新常識」という言葉が含まれているように、近年の時代状況を踏まえていたり、近年の教育政策に関するトピックが多い。
 - 発売から `{r} floor(as.numeric(difftime(Sys.Date(), as.Date("2021-09-09"), units = "days")) / 365.25)` 年程度が経過しており、初出はさらに古いものも含まれる点に注意すること

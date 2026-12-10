@@ -1,6 +1,6 @@
 # リポジトリ・フォルダ構成一覧（`FOLDER_STRUCTURE.md`）
 
-最終更新日：2026-12-06
+最終更新日：2026-12-10
 
 立教大学「教育社会学」（2026年度）の講義ノートおよび Reveal.js スライドを管理する Quarto Book リポジトリの全体構成です。  
 新しいファイル・フォルダを追加、移動、整理した際は、このファイルも合わせて更新してください。
@@ -96,8 +96,9 @@ lec2026-Rikkyo-SoE/
 - `20240531-mxt_chousa01-000036236-4.xls`（文部科学省関連調査データ）
 
 ### `fig/`
+- `10_delinquency_miyazaki1993.png`, `10_juvenile_crime.jpg`
 - `family_sociAgent.png`, `family_sociType.png`, `family_triangle.png`
-- `genGap_tertiary_zuhyo01-05-03.gif`, `genGap_zuhyo00-10.gif`
+- `genGap_tertiary_zuhyo01-05-03.gif`, `genGap_tertiary_zuhyo01-05-03.png`, `genGap_zuhyo00-10.gif`, `genGap_zuhyo00-10.png`
 - `gen_Furuta2016_p17.png`, `gen_Lcurve.png`, `gen_PISA_Lang.png`, `gen_PISA_Math.png`, `gen_PISA_Science.png`
 - `ijime_4layer.jpg`, `sch_caste.png`, `terakoya.jpg`
 
@@ -122,3 +123,4 @@ lec2026-Rikkyo-SoE/
 - **2026-11-22**: `Area_Education.qmd` を授業回数の関係で Book 構成から外して参考資料扱いへ変更（`PISA.qmd` と同様の位置づけ）。
 - **2026-11-27**: 第8回コメント（`comments/8_1.qmd`・`comments/8_2.qmd`）を追加し、第9回講義ノート（`Exclusion_Poverty.qmd`）へのフィードバック対応を反映。
 - **2026-12-06**: 第9回コメント（`comments/9_1.qmd`・`comments/9_2.qmd`）へのフィードバックを第10回講義ノート（`Exclusion_Delinquency.qmd`）に反映し、対応表を更新。
+- **2026-12-10**: `_quarto.yml` に日本語PDF出力（`lualatex` + `ltjsbook`、`docs/lec2026-Rikkyo-SoE.pdf`）を設定し、PDF対応用PNG図表（`genGap_zuhyo00-10.png`, `genGap_tertiary_zuhyo01-05-03.png`）と第10回追加図表（`10_delinquency_miyazaki1993.png`, `10_juvenile_crime.jpg`）を反映。
