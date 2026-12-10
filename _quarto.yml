@@ -10,6 +10,10 @@ book:
   title: "立教大学 教育社会学 (2026年度)"
   author: "胡中孟徳"
   date: "2026/9/21"
+  downloads: [pdf]
+  sidebar:
+    style: docked
+    background: light
   chapters:
     - index.qmd # 0
     - 1_intro.qmd # 1
