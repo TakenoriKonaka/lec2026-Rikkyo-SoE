@@ -1,6 +1,6 @@
 # リポジトリ・フォルダ構成一覧（`FOLDER_STRUCTURE.md`）
 
-最終更新日：2026-12-10
+最終更新日：2026-12-20
 
 立教大学「教育社会学」（2026年度）の講義ノートおよび Reveal.js スライドを管理する Quarto Book リポジトリの全体構成です。  
 新しいファイル・フォルダを追加、移動、整理した際は、このファイルも合わせて更新してください。
@@ -30,7 +30,7 @@ lec2026-Rikkyo-SoE/
 │
 ├── comments/                   # 学生コメントペーパー関連
 │   ├── _raw/                   # 【Git除外】Canvas LMS から出力した生データ（CSV / XLSX・個人情報含む）
-│   ├── 1_1.qmd 〜 10_2.qmd     # 匿名化・整形済みのコメント一覧（講義ノートへ include される）
+│   ├── 1_1.qmd 〜 11_2.qmd     # 匿名化・整形済みのコメント一覧（講義ノートへ include される）
 │   └── 6_1.html, 6_2.html, *_files/ # 単体レンダー等で残存している補助出力
 │
 ├── docs/                       # Quarto Book のビルド出力先（GitHub Pages 公開ディレクトリ）
@@ -64,8 +64,8 @@ lec2026-Rikkyo-SoE/
 | 8 | 選抜と配分（3）：入試と選抜、学歴社会論と就職 | `Selection_EntranceExam_Labor.qmd` | `Selection_EntranceExam_Labor_slide.qmd` | `comments/7_1`〜`7_2.qmd` | `comments/8_1`〜`8_2.qmd` |
 | 9 | 排除と包摂・逸脱（1）：子どもの貧困 | `Exclusion_Poverty.qmd` | `Exclusion_Poverty_slide.qmd` | `comments/8_1`〜`8_2.qmd` | `comments/9_1`〜`9_2.qmd` |
 | 10 | 排除と包摂・逸脱（2）：逸脱と非行 | `Exclusion_Delinquency.qmd` | `Exclusion_Delinquency_slide.qmd` | `comments/9_1`〜`9_2.qmd` | `comments/10_1`〜`10_2.qmd` |
-| 11 | 教育制度と政策（2）：教師と学校 | `Institution_Teacher.qmd` | `Institution_Teacher_slide.qmd` | `comments/10_1`〜`10_2.qmd` | —（今後追加） |
-| 12 | 教育制度と政策（3）：教育政策とエビデンス | `Institution_Policy.qmd` | `Institution_Policy_slide.qmd` | — | — |
+| 11 | 教育制度と政策（1）：教師と学校 | `Institution_Teacher.qmd` | `Institution_Teacher_slide.qmd` | `comments/10_1`〜`10_2.qmd` | `comments/11_1`〜`11_2.qmd` |
+| 12 | 教育制度と政策（2）：教育政策とエビデンス | `Institution_Policy.qmd` | `Institution_Policy_slide.qmd` | `comments/11_1`〜`11_2.qmd` | —（今後追加） |
 
 ### Book末尾・その他のルート `.qmd` ファイル
 
@@ -86,10 +86,10 @@ lec2026-Rikkyo-SoE/
 ## 3. 各サブフォルダの詳細
 
 ### `comments/`（学生コメント関連）
-- **匿名化済みリスト（Git管理対象）**：`1_1.qmd` 〜 `1_4.qmd`, `2_1.qmd` 〜 `2_3.qmd`, `3_1.qmd` 〜 `3_3.qmd`, `4_1.qmd` 〜 `4_2.qmd`, `5_1.qmd` 〜 `5_2.qmd`, `6_1.qmd` 〜 `6_2.qmd`, `7_1.qmd` 〜 `7_2.qmd`, `8_1.qmd` 〜 `8_2.qmd`, `9_1.qmd` 〜 `9_2.qmd`, `10_1.qmd` 〜 `10_2.qmd`
+- **匿名化済みリスト（Git管理対象）**：`1_1.qmd` 〜 `1_4.qmd`, `2_1.qmd` 〜 `2_3.qmd`, `3_1.qmd` 〜 `3_3.qmd`, `4_1.qmd` 〜 `4_2.qmd`, `5_1.qmd` 〜 `5_2.qmd`, `6_1.qmd` 〜 `6_2.qmd`, `7_1.qmd` 〜 `7_2.qmd`, `8_1.qmd` 〜 `8_2.qmd`, `9_1.qmd` 〜 `9_2.qmd`, `10_1.qmd` 〜 `10_2.qmd`, `11_1.qmd` 〜 `11_2.qmd`
   - すべて匿名化済みで、1回答1行の `- <回答>` 形式。各講義ノートの `::: {.callout-note collapse="true"}` 内に `{{< include comments/X_Y.qmd >}}` として読み込まれる。
 - **`comments/_raw/`（`.gitignore` によりGit管理外）**：
-  - `1_コメントペーパー_9_28 Survey Student Analysis Report.csv` 〜 `8_コメントペーパー_11_23 Survey Student Analysis Report.csv`、一部回の `.xlsx`、および `4_1.csv` を格納。
+  - `1_コメントペーパー_9_28 Survey Student Analysis Report.csv` 〜 `11_コメントペーパー_12_14 Survey Student Analysis Report.csv`、一部回の `.xlsx`、および `4_1.csv` を格納。
   - **学生の氏名・学籍番号等が含まれるため絶対にGitにコミットしないこと。**
 
 ### `data/`
@@ -124,3 +124,4 @@ lec2026-Rikkyo-SoE/
 - **2026-11-27**: 第8回コメント（`comments/8_1.qmd`・`comments/8_2.qmd`）を追加し、第9回講義ノート（`Exclusion_Poverty.qmd`）へのフィードバック対応を反映。
 - **2026-12-06**: 第9回コメント（`comments/9_1.qmd`・`comments/9_2.qmd`）へのフィードバックを第10回講義ノート（`Exclusion_Delinquency.qmd`）に反映し、対応表を更新。
 - **2026-12-10**: `_quarto.yml` に日本語PDF出力（`lualatex` + `ltjsbook`、`docs/lec2026-Rikkyo-SoE.pdf`）を設定し、PDF対応用PNG図表（`genGap_zuhyo00-10.png`, `genGap_tertiary_zuhyo01-05-03.png`）と第10回追加図表（`10_delinquency_miyazaki1993.png`, `10_juvenile_crime.jpg`）を反映。また、第10回コメント（`comments/10_1.qmd`・`comments/10_2.qmd`）を作成し、第11回講義ノート（`Institution_Teacher.qmd`）にフィードバックを反映。
+- **2026-12-20**: 第11回コメント（`comments/11_1.qmd`・`comments/11_2.qmd`）を匿名化作成し、次回講義ノート（`Institution_Policy.qmd`）にフィードバックを反映。対応表の回11・回12のタイトルも更新。
