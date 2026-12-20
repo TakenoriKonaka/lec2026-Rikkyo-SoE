@@ -100,7 +100,7 @@ lec2026-Rikkyo-SoE/
 - `family_sociAgent.png`, `family_sociType.png`, `family_triangle.png`
 - `genGap_tertiary_zuhyo01-05-03.gif`, `genGap_tertiary_zuhyo01-05-03.png`, `genGap_zuhyo00-10.gif`, `genGap_zuhyo00-10.png`
 - `gen_Furuta2016_p17.png`, `gen_Lcurve.png`, `gen_PISA_Lang.png`, `gen_PISA_Math.png`, `gen_PISA_Science.png`
-- `ijime_4layer.jpg`, `sch_caste.png`, `terakoya.jpg`
+- `ijime_4layer.jpg`, `oecd_publicExpenditure_2026.png`, `oecd_publicExpenditure_2026.svg`, `sch_caste.png`, `terakoya.jpg`
 
 ### `memo/`
 - `大学進学率_ジェンダー_国際比較.qmd`
